@@ -15,3 +15,5 @@ This is a responsive landing page built for the Women in DeFi Web2 C3 project.
 
 ## Live Demo
 https://women-in-defi-landing-page.vercel.app/
+
+Final submission completed - Women in DeFi Web2 C3 project
